@@ -2,7 +2,7 @@
 
 Full-stack JavaScript developer, 8+ years. Based in the UK.
 
-Senior Software Developer at Key Group by day; I take on selected freelance work alongside it.
+Senior Software Developer by day; I take on selected freelance work alongside it.
 Most of my day-to-day work lives in private Bitbucket repositories, so this profile is
 quieter than my actual output — what's here is personal work and side projects.
 
